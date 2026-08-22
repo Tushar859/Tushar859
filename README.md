@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Tushar Mishra</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?lines=Full+Stack+MERN+Developer;Final+Year+CSE+(AI+%26+ML)+Student;AWS+Certified+Solutions+Architect;150%2B+DSA+Problems;Open+to+SDE+Opportunities&center=true&width=600&height=50">
+  <img src="https://readme-typing-svg.herokuapp.com?lines=Full+Stack+MERN+Developer;Final+Year+CSE+(AI+%26+ML)+Student;150%2B+DSA+Problems;Open+to+SDE+Opportunities&center=true&width=600&height=50">
 </p>
 
 ---
@@ -9,7 +9,6 @@
 ## 👨‍💻 About Me
 
 - 🎓 Final Year B.Tech CSE (AI & ML) student at VIT Bhopal  
-- ☁️ AWS Certified Solutions Architect – Associate  
 - 💻 Full Stack MERN Developer  
 - 🧠 Solved 150+ DSA problems on LeetCode  
 - 💬 Built real-time chat & video calling applications  
