@@ -1,113 +1,196 @@
-# 👋 Hi, I'm Tushar Mishra
-
+<!-- ============ HEADER ============ -->
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?lines=MERN+Stack+%2B+GenAI+Developer;Final+Year+CSE+(AI+%26+ML)+Student;300%2B+DSA+Problems;Open+to+SDE+Opportunities&center=true&width=600&height=50" alt="Typing SVG" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2DD4BF,50:60A5FA,100:8B5CF6&height=200&section=header&text=Tushar%20Mishra&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=SDE%20%2B%20GenAI%20Engineer&descAlignY=58&descSize=20&animation=fadeIn" width="100%" />
 </p>
 
----
+<p align="center">
+  <a href="https://portfolio859.vercel.app">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=900&color=2DD4BF&center=true&vCenter=true&width=700&height=45&lines=I+build+AI+products+people+actually+use+%F0%9F%A4%96;RAG+%E2%80%A2+LangChain+%E2%80%A2+FAISS+%E2%80%A2+Gemini+%E2%80%A2+Groq;Full-stack+MERN+apps+with+secure+REST+APIs;Final-year+CSE+(AI+%26+ML)+%40+VIT+Bhopal;Open+to+SDE+and+GenAI+engineer+roles+%F0%9F%9A%80" alt="Typing SVG" />
+  </a>
+</p>
 
-## 👨‍💻 About Me
+<p align="center">
+  <a href="https://portfolio859.vercel.app"><img src="https://img.shields.io/badge/✨_Portfolio-Visit-2DD4BF?style=for-the-badge&labelColor=0B0D13" /></a>
+  <a href="https://www.linkedin.com/in/mishtrat859/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B0D13" /></a>
+  <a href="mailto:mishrat859@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0B0D13" /></a>
+  <img src="https://komarev.com/ghpvc/?username=Tushar859&style=for-the-badge&color=8B5CF6&label=Profile+views" />
+</p>
 
-- 🎓 Final Year B.Tech CSE (AI & ML) student at VIT Bhopal
-- 💻 MERN Stack + GenAI Developer
-- 🤖 Building AI-powered applications using Google Gemini and LLMs
-- 🧠 Solved 300+ DSA problems on LeetCode
-- 🔐 Experience with JWT Authentication & REST APIs
-- ☁️ Experience with Cloudinary and Nodemailer
-- 🚀 Actively seeking SDE & Software Engineering opportunities
+<!-- ============ ABOUT ============ -->
+<h2>🧑‍💻 About me</h2>
 
----
+<table>
+<tr>
+<td width="60%" valign="top">
 
-## 🛠️ Tech Stack
+```js
+const tushar = {
+  role:       "SDE + GenAI Engineer",
+  education:  "B.Tech CSE (AI & ML) @ VIT Bhopal",
+  cgpa:       8.61,
+  building:   ["RAG chatbots", "AI-powered web apps", "MERN platforms"],
+  dsa:        "300+ LeetCode • 100+ GFG • 200-Day Badge",
+  lookingFor: ["SDE roles", "GenAI engineer roles"],
+  funFact:    "My portfolio has an AI that answers questions about me 🤖",
+};
+```
 
-### 🚀 Frontend
+</td>
+<td width="40%" valign="top">
 
-![React](https://img.shields.io/badge/React-blue?style=for-the-badge&logo=react)
-![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js)
-![Vite](https://img.shields.io/badge/Vite-purple?style=for-the-badge&logo=vite)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-blue?style=for-the-badge&logo=tailwind-css)
-![DaisyUI](https://img.shields.io/badge/DaisyUI-purple?style=for-the-badge&logo=daisyui)
+🎓 **Final-year** CSE (AI & ML)<br/>
+🤖 Building **GenAI** with RAG and LLMs<br/>
+💻 Shipping **full-stack MERN** apps<br/>
+🧠 **400+** DSA problems solved<br/>
+🚀 **Open to SDE and GenAI roles**<br/><br/>
+💬 <a href="https://portfolio859.vercel.app"><b>Ask my AI about me →</b></a>
 
-### ⚙️ Backend
+</td>
+</tr>
+</table>
 
-![Node.js](https://img.shields.io/badge/Node.js-green?style=for-the-badge&logo=node.js)
-![Express.js](https://img.shields.io/badge/Express.js-black?style=for-the-badge&logo=express)
+<!-- ============ PROJECTS ============ -->
+<h2>🔥 Featured projects</h2>
 
-### 🗄️ Database
+<table>
+<tr>
+<td width="50%" valign="top">
 
-![MongoDB](https://img.shields.io/badge/MongoDB-darkgreen?style=for-the-badge&logo=mongodb)
-![Mongoose](https://img.shields.io/badge/Mongoose-red?style=for-the-badge&logo=mongoose)
+### 🤖 InterviewAI
+**AI-powered interview preparation**
 
-### 🧠 Languages
+Upload a resume and job description and get a personal prep report: a **0–100 match score**, likely questions with model answers, **severity-rated skill gaps** and a **day-wise roadmap**, plus an ATS-ready resume.
 
-![C++](https://img.shields.io/badge/C++-blue?style=for-the-badge&logo=cplusplus)
-![JavaScript](https://img.shields.io/badge/JavaScript-yellow?style=for-the-badge&logo=javascript)
-![Python](https://img.shields.io/badge/Python-blue?style=for-the-badge&logo=python)
+`React 19` `Node.js` `Express` `MongoDB` `Gemini` `Zod` `JWT` `Puppeteer`
 
-### 🤖 Generative AI
+<a href="https://interview-prep-ai-khaki-eight.vercel.app/"><img src="https://img.shields.io/badge/Live_demo-2DD4BF?style=flat-square&logo=vercel&logoColor=black" /></a>
+<a href="https://github.com/Tushar859/InterviewAI"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github" /></a>
 
-![Google Gemini](https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=googlegemini)
-![LLMs](https://img.shields.io/badge/LLMs-412991?style=for-the-badge)
-![Zod](https://img.shields.io/badge/Zod-3068B7?style=for-the-badge)
-![Puppeteer](https://img.shields.io/badge/Puppeteer-40B5A4?style=for-the-badge&logo=puppeteer)
+</td>
+<td width="50%" valign="top">
 
-### 🔧 Tools & Concepts
+### 🩺 MediBot
+**AI medical chatbot using RAG**
 
-![Git](https://img.shields.io/badge/Git-orange?style=for-the-badge&logo=git)
-![GitHub](https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github)
-![REST APIs](https://img.shields.io/badge/REST_APIs-grey?style=for-the-badge)
-![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge)
-![Cloudinary](https://img.shields.io/badge/Cloudinary-blue?style=for-the-badge&logo=cloudinary)
-![Nodemailer](https://img.shields.io/badge/Nodemailer-green?style=for-the-badge)
-![Zustand](https://img.shields.io/badge/Zustand-brown?style=for-the-badge)
-![TanStack Query](https://img.shields.io/badge/TanStack_Query-red?style=for-the-badge)
+Answers medical questions from an encyclopedia PDF, grounded in retrieved passages. Chunking → **Sentence Transformers** → **FAISS** top-3 retrieval → **Groq-hosted Llama**, with sources shown beside each answer.
 
----
+`Python` `LangChain` `FAISS` `Hugging Face` `Groq` `Llama` `Streamlit`
 
-## 🔥 Projects
+<a href="https://medibot-rag-assistant.streamlit.app"><img src="https://img.shields.io/badge/Live_demo-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" /></a>
 
-### 🎓 EduConnect – Full-Stack EdTech Web Application
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-**Tech Stack:** MongoDB, Express.js, React.js, Node.js, JWT, REST APIs, Cloudinary, Nodemailer
+### 🌐 Portfolio + "Ask my AI"
+**Built from scratch**
 
-- 🔐 Implemented JWT-based authentication and role-based access control for instructors and students.
-- 📚 Built course discovery, enrollment, instructor course management, and student learning workflows using React.js, React Router, Axios, and Tailwind CSS.
-- ⚙️ Developed RESTful APIs with Node.js and Express.js for user, course, section, and enrollment management.
-- ☁️ Integrated MongoDB for data persistence and Cloudinary for course media management.
-- 📧 Implemented OTP-based email verification and password recovery using Nodemailer.
+Animated skills network, glass UI, and a built-in **AI assistant** (Vercel serverless + Groq) that streams answers about my work, grounded in my resume.
 
----
+`React` `Vite` `Canvas API` `Vercel Functions` `Groq`
 
-### 🎟️ Eventora – Full-Stack Event Booking Platform
+<a href="https://portfolio859.vercel.app"><img src="https://img.shields.io/badge/Live-8B5CF6?style=flat-square&logo=vercel&logoColor=white" /></a>
+<a href="https://github.com/Tushar859/Portfolio859"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github" /></a>
 
-**Tech Stack:** MongoDB, Express.js, React.js, Node.js, JWT, REST APIs, Tailwind CSS, Nodemailer
+</td>
+<td width="50%" valign="top">
 
-- 🔐 Implemented JWT authentication, bcrypt password hashing, and role-based authorization for users and administrators.
-- 🎫 Built responsive interfaces for event discovery, event details, bookings, and admin management using React.js and Tailwind CSS.
-- ⚙️ Developed RESTful APIs for event and booking management with CRUD operations and MongoDB persistence.
-- 💺 Implemented seat-availability validation and complete booking workflows.
-- 📧 Integrated email OTP-based two-factor authentication using Nodemailer.
+### 🎓 EduConnect
+**Full-stack EdTech platform**
 
----
+Role-based access for instructors and students, course discovery and enrollment, instructor course management, **Cloudinary** media and **OTP email verification**.
 
-### 🤖 [InterviewAI – AI-Powered Interview Preparation](https://github.com/Tushar859/InterviewAI)
+`MERN` `JWT` `REST APIs` `Cloudinary` `Nodemailer` `Tailwind`
 
-**Tech Stack:** React.js, Vite, SCSS, Node.js, Express.js, MongoDB, Mongoose, Google Gemini API, Zod, JWT, Puppeteer
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
 
-- 🤖 Integrated Google Gemini API to generate personalized interview preparation reports based on job descriptions and candidate profiles.
-- 📊 Implemented job-match scoring, technical and behavioral interview questions, skill-gap analysis, and a day-wise preparation roadmap.
-- 📄 Developed AI-powered, ATS-friendly resume generation with downloadable PDF output using Puppeteer.
-- 🔐 Implemented JWT-based authentication, HTTP cookie handling, password hashing, and token blacklisting.
-- 🗄️ Designed MongoDB schemas and REST APIs to save, retrieve, and manage interview preparation reports.
+### 🎟️ Eventora — full-stack event booking platform
+JWT + bcrypt auth with **role-based admin access**, event discovery and booking, **seat-availability validation**, and **email OTP two-factor authentication**.
+&nbsp; `MERN` `JWT` `bcrypt` `Tailwind CSS` `Nodemailer`
 
----
+</td>
+</tr>
+</table>
 
-## 📫 Connect With Me
+<!-- ============ TECH STACK ============ -->
+<h2>🛠️ Tech stack</h2>
 
-- 💼 LinkedIn: [linkedin.com/in/mishtrat859](https://www.linkedin.com/in/mishtrat859/)
-- 📧 Email: [mishtrat859@gmail.com](mailto:mishtrat859@gmail.com)
-- 💻 GitHub: [github.com/Tushar859](https://github.com/Tushar859)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,py,js,html,css,react,nextjs,vite,tailwind,nodejs,express,mongodb,mysql&perline=13" /><br/><br/>
+  <img src="https://skillicons.dev/icons?i=git,github,postman,aws,vercel,vscode,linux&perline=7" />
+</p>
 
----
+<p align="center"><b>🤖 GenAI and LLMs</b></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/RAG-2DD4BF?style=for-the-badge&logoColor=black" />
+  <img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
+  <img src="https://img.shields.io/badge/Gemini_API-8E75F0?style=for-the-badge&logo=googlegemini&logoColor=white" />
+  <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Llama-0866FF?style=for-the-badge&logo=meta&logoColor=white" />
+  <img src="https://img.shields.io/badge/Sentence_Transformers-6E56CF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Zod-3068B7?style=for-the-badge&logo=zod&logoColor=white" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+</p>
 
-⭐ Thanks for visiting my profile!
+<p align="center"><b>⚙️ Also comfortable with</b></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white" />
+  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
+  <img src="https://img.shields.io/badge/Zustand-443E38?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/TanStack_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white" />
+  <img src="https://img.shields.io/badge/DaisyUI-5A0EF8?style=for-the-badge&logo=daisyui&logoColor=white" />
+  <img src="https://img.shields.io/badge/Puppeteer-40B5A4?style=for-the-badge&logo=puppeteer&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white" />
+  <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" />
+  <img src="https://img.shields.io/badge/Nodemailer-22B573?style=for-the-badge" />
+</p>
+
+<!-- ============ STATS ============ -->
+<h2>📊 GitHub stats</h2>
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Tushar859&show_icons=true&hide_border=true&bg_color=0B0D13&title_color=2DD4BF&icon_color=8B5CF6&text_color=C9D1D9&rank_icon=github&count_private=true" />
+  <img height="165" src="https://streak-stats.demolab.com?user=Tushar859&hide_border=true&background=0B0D13&ring=2DD4BF&fire=8B5CF6&currStreakLabel=2DD4BF&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" />
+</p>
+<p align="center">
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tushar859&layout=compact&hide_border=true&bg_color=0B0D13&title_color=2DD4BF&text_color=C9D1D9&langs_count=8" />
+</p>
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Tushar859&bg_color=0B0D13&color=C9D1D9&line=2DD4BF&point=8B5CF6&area=true&area_color=2DD4BF&hide_border=true&title_color=2DD4BF" />
+</p>
+
+<!-- ============ ACHIEVEMENTS ============ -->
+<h2>🏆 Achievements</h2>
+
+<table align="center">
+<tr>
+<td align="center" width="50%">
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /><br/>
+<h3>300+</h3>DSA problems solved<br/><b>🔥 200 Days Coding Badge</b>
+</td>
+<td align="center" width="50%">
+<img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" /><br/>
+<h3>100+</h3>DSA problems solved<br/><b>💡 Core DSA and algorithms</b>
+</td>
+</tr>
+</table>
+
+<!-- ============ FOOTER ============ -->
+<h2>📫 Let's connect</h2>
+
+<p align="center">
+  <a href="https://portfolio859.vercel.app"><img src="https://img.shields.io/badge/Portfolio-2DD4BF?style=for-the-badge&logo=vercel&logoColor=black" /></a>
+  <a href="https://www.linkedin.com/in/mishtrat859/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:mishrat859@gmail.com"><img src="https://img.shields.io/badge/mishrat859@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://github.com/Tushar859"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+</p>
+
+<p align="center"><i>Open to SDE and GenAI engineer roles. Let's build something great together. ⭐</i></p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,50:60A5FA,100:2DD4BF&height=120&section=footer" width="100%" />
