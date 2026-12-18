@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://portfolio859.vercel.app">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=900&color=2DD4BF&center=true&vCenter=true&width=700&height=45&lines=I+build+AI+products+people+actually+use+%F0%9F%A4%96;RAG+%E2%80%A2+LangChain+%E2%80%A2+FAISS+%E2%80%A2+Gemini+%E2%80%A2+Groq;Full-stack+MERN+apps+with+secure+REST+APIs;Final-year+CSE+(AI+%26+ML)+%40+VIT+Bhopal;Open+to+SDE+and+GenAI+engineer+roles+%F0%9F%9A%80" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=900&color=2DD4BF&center=true&vCenter=true&width=700&height=45&lines=I+build+AI+products+people+actually+use+%F0%9F%A4%96;LangGraph+%E2%80%A2+RAG+%E2%80%A2+MCP+%E2%80%A2+Gemini+%E2%80%A2+Groq;Full-stack+MERN+apps+with+secure+REST+APIs;Final-year+CSE+(AI+%26+ML)+%40+VIT+Bhopal;Open+to+SDE+and+GenAI+engineer+roles+%F0%9F%9A%80" alt="Typing SVG" />
   </a>
 </p>
 
@@ -28,7 +28,7 @@ const tushar = {
   role:       "SDE + GenAI Engineer",
   education:  "B.Tech CSE (AI & ML) @ VIT Bhopal",
   cgpa:       8.61,
-  building:   ["RAG chatbots", "AI-powered web apps", "MERN platforms"],
+  building:   ["LangGraph agents", "RAG apps", "MERN platforms"],
   dsa:        "300+ LeetCode • 100+ GFG • 200-Day Badge",
   lookingFor: ["SDE roles", "GenAI engineer roles"],
   funFact:    "My portfolio has an AI that answers questions about me 🤖",
@@ -39,7 +39,7 @@ const tushar = {
 <td width="40%" valign="top">
 
 🎓 **Final-year** CSE (AI & ML)<br/>
-🤖 Building **GenAI** with RAG and LLMs<br/>
+🤖 Building **AI agents and RAG apps**<br/>
 💻 Shipping **full-stack MERN** apps<br/>
 🧠 **400+** DSA problems solved<br/>
 🚀 **Open to SDE and GenAI roles**<br/><br/>
@@ -53,6 +53,58 @@ const tushar = {
 <h2>🔥 Featured projects</h2>
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+### ✅ Verity
+**PDF assistant that checks its own answers**
+
+Ask questions across several PDFs. A **Self-RAG** graph grades each passage, **checks the answer against its sources** and cites the page. If the PDFs have no answer, it **searches the web** and says so.
+
+`Python` `LangGraph` `Gemini` `FAISS` `Tavily` `SQLite` `Streamlit`
+
+<a href="https://github.com/Tushar859/ChatBot"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github" /></a>
+
+</td>
+<td width="50%" valign="top">
+
+### ✈️ TripMate
+**Multi-agent travel planner**
+
+A **supervisor** routes each request to flight, hotel, weather, budget and itinerary agents. **Input guardrails** block off-topic requests, and the **user approves** the draft before the final plan.
+
+`Python` `LangGraph` `MCP` `FastAPI` `Groq` `PostgreSQL` `Docker`
+
+<a href="https://github.com/Tushar859/TripMate"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github" /></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🎬 AI Video Assistant
+**Chat with any video or recording**
+
+Turns a YouTube link or uploaded file into a title, summary, **action items**, key decisions and open questions, then answers questions about it with **RAG**. Handles English and **Hinglish** audio.
+
+`Python` `LangChain` `Whisper` `Sarvam AI` `ChromaDB` `Groq` `Streamlit`
+
+<a href="https://github.com/Tushar859/AI-Video-Assistant"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github" /></a>
+
+</td>
+<td width="50%" valign="top">
+
+### 📺 TubeTutor
+**YouTube study assistant**
+
+Turns a video transcript into **PDF notes**, a **scored quiz** with explanations and a retry for missed questions, and a **chat that answers only from the video**.
+
+`Python` `LangGraph` `LangChain` `Gemini` `FAISS` `Pydantic` `Streamlit`
+
+<a href="https://github.com/Tushar859/TubeTutor"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github" /></a>
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
@@ -77,6 +129,7 @@ Answers medical questions from an encyclopedia PDF, grounded in retrieved passag
 `Python` `LangChain` `FAISS` `Hugging Face` `Groq` `Llama` `Streamlit`
 
 <a href="https://medibot-rag-assistant.streamlit.app"><img src="https://img.shields.io/badge/Live_demo-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" /></a>
+<a href="https://github.com/Tushar859/MediBot"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github" /></a>
 
 </td>
 </tr>
@@ -120,15 +173,19 @@ JWT + bcrypt auth with **role-based admin access**, event discovery and booking,
 <h2>🛠️ Tech stack</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,py,js,html,css,react,nextjs,vite,tailwind,nodejs,express,mongodb,mysql&perline=13" /><br/><br/>
+  <img src="https://skillicons.dev/icons?i=cpp,py,js,html,css,react,nextjs,vite,tailwind,nodejs,express,fastapi,mongodb,mysql,postgres&perline=15" /><br/><br/>
   <img src="https://skillicons.dev/icons?i=git,github,postman,aws,vercel,vscode,linux&perline=7" />
 </p>
 
 <p align="center"><b>🤖 GenAI and LLMs</b></p>
 <p align="center">
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white" />
+  <img src="https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" />
   <img src="https://img.shields.io/badge/RAG-2DD4BF?style=for-the-badge&logoColor=black" />
   <img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/ChromaDB-FF6446?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Whisper-412991?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
   <img src="https://img.shields.io/badge/Gemini_API-8E75F0?style=for-the-badge&logo=googlegemini&logoColor=white" />
   <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge" />
