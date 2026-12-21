@@ -74,7 +74,7 @@ Ask questions across several PDFs. An **11-node Self-RAG** graph grades each pas
 
 A **supervisor** routes each request to flight, hotel, weather, budget and itinerary agents. **Input guardrails** block off-topic requests (cutting LLM calls on them from 7 to 1), and the **user approves** the draft before the final plan.
 
-`Python` `LangGraph` `MCP` `FastAPI` `Groq` `PostgreSQL` `Docker`
+`Python` `LangGraph` `MCP` `FastAPI` `Gemini` `SQLite` `Docker`
 
 <a href="https://tripmate-y2yx.onrender.com"><img src="https://img.shields.io/badge/Live_demo-46E3B7?style=flat-square&logo=render&logoColor=white" /></a>
 <a href="https://github.com/Tushar859/TripMate"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github" /></a>
@@ -125,11 +125,11 @@ Upload a resume and job description and get a personal prep report: a **0–100 
 <td width="50%" valign="top">
 
 ### 🩺 MediBot
-**AI medical chatbot using RAG**
+**RAG medical document assistant**
 
-Answers questions on medical PDFs with **page citations**. 800-character chunks raised Hit@3 from 70% to 90% on a 20-question benchmark; **52 pytest tests** run in GitHub Actions. Chunking → **Sentence Transformers** → **FAISS** top-3 retrieval → **Groq-hosted Llama**, with streamed replies.
+Answers questions on medical PDFs with **page citations**. 800-character chunks raised Hit@3 from 70% to 90% on a 20-question benchmark; **52 pytest tests** run in GitHub Actions. Chunking → **Sentence Transformers** → **FAISS** top-3 retrieval → **GPT-OSS on Groq**, with streamed replies.
 
-`Python` `LangChain` `FAISS` `Hugging Face` `Groq` `Llama` `Tesseract OCR` `pytest` `GitHub Actions` `Streamlit`
+`Python` `LangChain` `FAISS` `Hugging Face` `Groq` `Tesseract OCR` `pytest` `GitHub Actions` `Streamlit`
 
 <a href="https://medibot-rag-assistant.streamlit.app"><img src="https://img.shields.io/badge/Live_demo-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" /></a>
 <a href="https://github.com/Tushar859/MediBot"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github" /></a>
@@ -178,7 +178,7 @@ JWT + bcrypt auth with **role-based admin access**, event discovery and booking,
 <h2>🛠️ Tech stack</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,py,js,html,css,react,redux,nextjs,vite,tailwind,nodejs,express,fastapi,mongodb,mysql,postgres,sqlite&perline=16" /><br/><br/>
+  <img src="https://skillicons.dev/icons?i=cpp,py,js,html,css,react,redux,nextjs,vite,tailwind,nodejs,express,fastapi,mongodb,mysql,sqlite&perline=16" /><br/><br/>
   <img src="https://skillicons.dev/icons?i=git,github,postman,docker,githubactions,aws,vercel,vscode,linux&perline=9" />
 </p>
 
@@ -198,7 +198,7 @@ JWT + bcrypt auth with **role-based admin access**, event discovery and booking,
   <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
   <img src="https://img.shields.io/badge/Gemini_API-8E75F0?style=for-the-badge&logo=googlegemini&logoColor=white" />
   <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Llama-0866FF?style=for-the-badge&logo=meta&logoColor=white" />
+  <img src="https://img.shields.io/badge/GPT--OSS-10A37F?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Sentence_Transformers-6E56CF?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Zod-3068B7?style=for-the-badge&logo=zod&logoColor=white" />
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
@@ -228,9 +228,6 @@ JWT + bcrypt auth with **role-based admin access**, event discovery and booking,
 </p>
 <p align="center">
   <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tushar859&layout=compact&hide_border=true&bg_color=0B0D13&title_color=2DD4BF&text_color=C9D1D9&langs_count=8" />
-</p>
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Tushar859&bg_color=0B0D13&color=C9D1D9&line=2DD4BF&point=8B5CF6&area=true&area_color=2DD4BF&hide_border=true&title_color=2DD4BF" />
 </p>
 
 <!-- ============ ACHIEVEMENTS ============ -->
