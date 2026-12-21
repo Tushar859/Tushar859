@@ -1,11 +1,11 @@
 <!-- ============ HEADER ============ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2DD4BF,50:60A5FA,100:8B5CF6&height=200&section=header&text=Tushar%20Mishra&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=SDE%20%2B%20GenAI%20Engineer&descAlignY=58&descSize=20&animation=fadeIn" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2DD4BF,50:60A5FA,100:8B5CF6&height=200&section=header&text=Tushar%20Mishra&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=SDE%20%2B%20AI%2FML%20Engineer&descAlignY=58&descSize=20&animation=fadeIn" width="100%" />
 </p>
 
 <p align="center">
   <a href="https://portfolio859.vercel.app">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=900&color=2DD4BF&center=true&vCenter=true&width=700&height=45&lines=I+build+AI+products+people+actually+use+%F0%9F%A4%96;LangGraph+%E2%80%A2+RAG+%E2%80%A2+MCP+%E2%80%A2+Gemini+%E2%80%A2+Groq;Full-stack+MERN+apps+with+secure+REST+APIs;Final-year+CSE+(AI+%26+ML)+%40+VIT+Bhopal;Open+to+SDE+and+GenAI+engineer+roles+%F0%9F%9A%80" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=900&color=2DD4BF&center=true&vCenter=true&width=700&height=45&lines=I+build+AI+products+people+actually+use+%F0%9F%A4%96;LangGraph+%E2%80%A2+RAG+%E2%80%A2+MCP+%E2%80%A2+Gemini+%E2%80%A2+Groq;Full-stack+MERN+apps+with+secure+REST+APIs;Final-year+CSE+(AI+%26+ML)+%40+VIT+Bhopal;Open+to+SDE+and+AI%2FML+engineer+roles+%F0%9F%9A%80" alt="Typing SVG" />
   </a>
 </p>
 
@@ -25,12 +25,12 @@
 
 ```js
 const tushar = {
-  role:       "SDE + GenAI Engineer",
+  role:       "SDE + AI/ML Engineer",
   education:  "B.Tech CSE (AI & ML) @ VIT Bhopal",
   cgpa:       8.61,
   building:   ["LangGraph agents", "RAG apps", "MERN platforms"],
-  dsa:        "300+ LeetCode • 100+ GFG • 200-Day Badge",
-  lookingFor: ["SDE roles", "GenAI engineer roles"],
+  dsa:        "335 LeetCode • 100+ GFG • 200-Day Badge",
+  lookingFor: ["SDE roles", "AI/ML engineer roles"],
   funFact:    "My portfolio has an AI that answers questions about me 🤖",
 };
 ```
@@ -42,7 +42,7 @@ const tushar = {
 🤖 Building **AI agents and RAG apps**<br/>
 💻 Shipping **full-stack MERN** apps<br/>
 🧠 **400+** DSA problems solved<br/>
-🚀 **Open to SDE and GenAI roles**<br/><br/>
+🚀 **Open to SDE and AI/ML roles**<br/><br/>
 💬 <a href="https://portfolio859.vercel.app"><b>Ask my AI about me →</b></a>
 
 </td>
@@ -59,10 +59,11 @@ const tushar = {
 ### ✅ Verity
 **PDF assistant that checks its own answers**
 
-Ask questions across several PDFs. A **Self-RAG** graph grades each passage, **checks the answer against its sources** and cites the page. If the PDFs have no answer, it **searches the web** and says so.
+Ask questions across several PDFs. An **11-node Self-RAG** graph grades each passage, rewrites weak queries, **checks the answer against its sources** and cites the page. If the PDFs have no answer, it **searches the web** and says so.
 
 `Python` `LangGraph` `Gemini` `FAISS` `Tavily` `SQLite` `Streamlit`
 
+<a href="https://tusharverity.streamlit.app"><img src="https://img.shields.io/badge/Live_demo-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" /></a>
 <a href="https://github.com/Tushar859/ChatBot"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github" /></a>
 
 </td>
@@ -71,10 +72,11 @@ Ask questions across several PDFs. A **Self-RAG** graph grades each passage, **c
 ### ✈️ TripMate
 **Multi-agent travel planner**
 
-A **supervisor** routes each request to flight, hotel, weather, budget and itinerary agents. **Input guardrails** block off-topic requests, and the **user approves** the draft before the final plan.
+A **supervisor** routes each request to flight, hotel, weather, budget and itinerary agents. **Input guardrails** block off-topic requests (cutting LLM calls on them from 7 to 1), and the **user approves** the draft before the final plan.
 
 `Python` `LangGraph` `MCP` `FastAPI` `Groq` `PostgreSQL` `Docker`
 
+<a href="https://tripmate-y2yx.onrender.com"><img src="https://img.shields.io/badge/Live_demo-46E3B7?style=flat-square&logo=render&logoColor=white" /></a>
 <a href="https://github.com/Tushar859/TripMate"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github" /></a>
 
 </td>
@@ -97,10 +99,11 @@ Turns a YouTube link or uploaded file into a title, summary, **action items**, k
 ### 📺 TubeTutor
 **YouTube study assistant**
 
-Turns a video transcript into **PDF notes**, a **scored quiz** with explanations and a retry for missed questions, and a **chat that answers only from the video**.
+Turns YouTube lectures up to 2 hours long (English or Hindi captions) into **PDF notes**, a **scored quiz** with explanations and a retry for missed questions, and a **chat that answers only from the video**. **RAG** cuts prompt context by over 80% on a 6,000-word transcript.
 
 `Python` `LangGraph` `LangChain` `Gemini` `FAISS` `Pydantic` `Streamlit`
 
+<a href="https://tushartubetutor.streamlit.app"><img src="https://img.shields.io/badge/Live_demo-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" /></a>
 <a href="https://github.com/Tushar859/TubeTutor"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github" /></a>
 
 </td>
@@ -111,7 +114,7 @@ Turns a video transcript into **PDF notes**, a **scored quiz** with explanations
 ### 🤖 InterviewAI
 **AI-powered interview preparation**
 
-Upload a resume and job description and get a personal prep report: a **0–100 match score**, likely questions with model answers, **severity-rated skill gaps** and a **day-wise roadmap**, plus an ATS-ready resume.
+Upload a resume and job description and get a personal prep report: a **0–100 match score**, likely questions with model answers, **severity-rated skill gaps** and a **day-wise roadmap**, plus an ATS-ready resume. **JWT** cookie auth with a token blacklist.
 
 `React 19` `Node.js` `Express` `MongoDB` `Gemini` `Zod` `JWT` `Puppeteer`
 
@@ -124,9 +127,9 @@ Upload a resume and job description and get a personal prep report: a **0–100 
 ### 🩺 MediBot
 **AI medical chatbot using RAG**
 
-Answers medical questions from an encyclopedia PDF, grounded in retrieved passages. Chunking → **Sentence Transformers** → **FAISS** top-3 retrieval → **Groq-hosted Llama**, with sources shown beside each answer.
+Answers questions on medical PDFs with **page citations**. 800-character chunks raised Hit@3 from 70% to 90% on a 20-question benchmark; **52 pytest tests** run in GitHub Actions. Chunking → **Sentence Transformers** → **FAISS** top-3 retrieval → **Groq-hosted Llama**, with streamed replies.
 
-`Python` `LangChain` `FAISS` `Hugging Face` `Groq` `Llama` `Streamlit`
+`Python` `LangChain` `FAISS` `Hugging Face` `Groq` `Llama` `Tesseract OCR` `pytest` `GitHub Actions` `Streamlit`
 
 <a href="https://medibot-rag-assistant.streamlit.app"><img src="https://img.shields.io/badge/Live_demo-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" /></a>
 <a href="https://github.com/Tushar859/MediBot"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github" /></a>
@@ -152,9 +155,11 @@ Animated skills network, glass UI, and a built-in **AI assistant** (Vercel serve
 ### 🎓 EduConnect
 **Full-stack EdTech platform**
 
-Role-based access for instructors and students, course discovery and enrollment, instructor course management, **Cloudinary** media and **OTP email verification**.
+A team project where I worked mainly on the backend. **36 REST API routes**, role-based access for 3 user types, **Razorpay** payments verified with HMAC-SHA256, **Cloudinary** media and **OTP email verification**.
 
-`MERN` `JWT` `REST APIs` `Cloudinary` `Nodemailer` `Tailwind`
+`MERN` `Redux Toolkit` `JWT` `Razorpay` `Cloudinary` `Nodemailer` `Tailwind`
+
+<a href="https://github.com/Tushar859/EduConnect"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github" /></a>
 
 </td>
 </tr>
@@ -173,8 +178,8 @@ JWT + bcrypt auth with **role-based admin access**, event discovery and booking,
 <h2>🛠️ Tech stack</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,py,js,html,css,react,nextjs,vite,tailwind,nodejs,express,fastapi,mongodb,mysql,postgres&perline=15" /><br/><br/>
-  <img src="https://skillicons.dev/icons?i=git,github,postman,aws,vercel,vscode,linux&perline=7" />
+  <img src="https://skillicons.dev/icons?i=cpp,py,js,html,css,react,redux,nextjs,vite,tailwind,nodejs,express,fastapi,mongodb,mysql,postgres,sqlite&perline=16" /><br/><br/>
+  <img src="https://skillicons.dev/icons?i=git,github,postman,docker,githubactions,aws,vercel,vscode,linux&perline=9" />
 </p>
 
 <p align="center"><b>🤖 GenAI and LLMs</b></p>
@@ -183,6 +188,10 @@ JWT + bcrypt auth with **role-based admin access**, event discovery and booking,
   <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white" />
   <img src="https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" />
   <img src="https://img.shields.io/badge/RAG-2DD4BF?style=for-the-badge&logoColor=black" />
+  <img src="https://img.shields.io/badge/AI_Agents-6E56CF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Tavily-2F8D46?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white" />
   <img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge" />
   <img src="https://img.shields.io/badge/ChromaDB-FF6446?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Whisper-412991?style=for-the-badge" />
@@ -206,6 +215,8 @@ JWT + bcrypt auth with **role-based admin access**, event discovery and booking,
   <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white" />
   <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" />
   <img src="https://img.shields.io/badge/Nodemailer-22B573?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Razorpay-0C2451?style=for-the-badge&logo=razorpay&logoColor=white" />
+  <img src="https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" />
 </p>
 
 <!-- ============ STATS ============ -->
@@ -229,7 +240,7 @@ JWT + bcrypt auth with **role-based admin access**, event discovery and booking,
 <tr>
 <td align="center" width="50%">
 <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /><br/>
-<h3>300+</h3>DSA problems solved<br/><b>🔥 200 Days Coding Badge</b>
+<h3>335</h3>problems solved (180 Medium, 23 Hard)<br/><b>🔥 200 Days Coding Badge</b>
 </td>
 <td align="center" width="50%">
 <img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" /><br/>
@@ -248,6 +259,6 @@ JWT + bcrypt auth with **role-based admin access**, event discovery and booking,
   <a href="https://github.com/Tushar859"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
-<p align="center"><i>Open to SDE and GenAI engineer roles. Let's build something great together. ⭐</i></p>
+<p align="center"><i>Open to SDE and AI/ML engineer roles. Let's build something great together. ⭐</i></p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,50:60A5FA,100:2DD4BF&height=120&section=footer" width="100%" />
